@@ -1,6 +1,9 @@
 # Weekly Updates
 We will keep a daily/weekly update on progress happening in our Project as time goes on. 
 
+### 10/30/2015
+Added a new virtual TEDS Reader/Writer that works on XML rather than Binary Strings. This implementation can also pull xml from a website to use.
+
 ### 10/15/2015
 The group went over the very basics behind Agile Project planning and continued work on the implementation conversion. We have decided to adopt a modified version of Scrum to help communicate with the Working group and the team here at Rowan.
 
